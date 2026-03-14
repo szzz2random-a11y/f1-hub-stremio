@@ -1,0 +1,9 @@
+{
+  "name": "f1-hub-stremio",
+  "version": "1.0.0",
+  "description": "Dedicated F1 Stremio addon — calendar, live races, highlights, onboard, team radio",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "stremio-addon-sdk": "^1.6.10" },
+  "engines": { "node": ">=16" }
+}

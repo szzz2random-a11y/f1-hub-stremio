@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: f1-hub-stremio
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: YT_API_KEY
+        sync: false
+    healthCheckPath: /manifest.json
